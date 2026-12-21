@@ -5,7 +5,7 @@ function yes() {
     document.getElementById("no-response").style.display = "none";
 
     setTimeout(function() {
-        window.location.href = "index.html";
+        window.location.href = "home.html";
     }, 2000);
 }
 
